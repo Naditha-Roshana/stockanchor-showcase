@@ -13,7 +13,7 @@
 ![Database](https://img.shields.io/badge/database-MySQL%208-4479A1?logo=mysql&logoColor=white)
 ![ORM](https://img.shields.io/badge/ORM-Prisma-2D3748?logo=prisma&logoColor=white)
 
-**[🌐 Live Demo](#-live-demo)** · **[✨ Features](#-main-features)** · **[🏗️ Architecture](#%EF%B8%8F-system-architecture)** · **[📬 Contact](#-contact--project-inquiries)**
+**[✨ Features](#-main-features)** · **[🏗️ Architecture](#%EF%B8%8F-system-architecture)** · **[📬 Contact](#-contact--project-inquiries)**
 
 </div>
 
@@ -179,16 +179,6 @@ The `shared` package is the single source of truth for validation rules, permiss
 
 ---
 
-## 🌐 Live Demo
-
-<!-- Fill in ONE of the options below and delete the others. Do not publish demo credentials here. -->
-
-- **Live demo:** `[Add URL here]`
-- **Video walkthrough:** `[Add link here]`
-- **Demo access:** *Available on request, see [Contact](#-contact--project-inquiries).*
-
----
-
 ## 👨‍💻 My Role & Contributions
 
 <!--
@@ -196,7 +186,7 @@ The `shared` package is the single source of truth for validation rules, permiss
   honestly. Keep only the lines that apply to you.
 -->
 
-**Role:** `[e.g. Full-Stack Developer / Solo Developer / Team Member]`
+**Role:** `[e.g. Full-Stack Developer / Solo Developer`
 
 | Area | My contribution |
 |---|---|
@@ -217,8 +207,6 @@ The `shared` package is the single source of truth for validation rules, permiss
 The current release is the **Basic Plan (v1)**. Ideas under consideration:
 
 - [ ] Additional subscription plans beyond Basic
-- [ ] `[Add your own planned feature]`
-- [ ] `[Add your own planned feature]`
 
 ---
 
@@ -228,10 +216,10 @@ Interested in StockAnchor, a demo, or working together? Get in touch:
 
 | | |
 |---|---|
-| 👤 **Name** | `[Your name]` |
-| 📧 **Email** | `[your.email@example.com]` |
-| 💼 **LinkedIn** | `[LinkedIn URL]` |
-| 🐙 **GitHub** | `[GitHub profile URL]` |
+| 👤 **Name** | `Naditha Roshana` |
+| 📧 **Email** | `Rush.dev.lk@gmail.com` |
+| 💼 **LinkedIn** | `www.linkedin.com/in/naditha-roshana-465045447` |
+| 🐙 **GitHub** | `https://github.com/Naditha-Roshana/` |
 
 ---
 
@@ -239,6 +227,6 @@ Interested in StockAnchor, a demo, or working together? Get in touch:
 
 ⭐ *Thanks for taking a look at StockAnchor.*
 
-© `[Year]` `[Your name]`. All rights reserved. The source code is private and not licensed for reuse.
+© `2026` `Naditha Roshana`. All rights reserved. The source code is private and not licensed for reuse.
 
 </div>
