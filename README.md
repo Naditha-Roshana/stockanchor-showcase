@@ -133,15 +133,15 @@ The `shared` package is the single source of truth for validation rules, permiss
 
 ## 📸 Screenshots & UI Previews
 
-### 🖥️ Dashboard
-*Stock value, product and unit counts, low / out-of-stock indicators, today's movements, a 14-day stock in vs out chart, and a "Needs attention" list, with quick actions and a `Ctrl + K` search.*
-
-![StockAnchor dashboard](assets/screenshots/dashboard.png)
-
 ### 🔐 Sign-in
 *Clean split-screen sign-in with a link to create a business account and a password-reset option.*
 
 ![StockAnchor sign-in page](assets/screenshots/login.png)
+
+### 🖥️ Dashboard
+*Stock value, product and unit counts, low / out-of-stock indicators, today's movements, a 14-day stock in vs out chart, and a "Needs attention" list, with quick actions and a `Ctrl + K` search.*
+
+![StockAnchor dashboard](assets/screenshots/dashboard.png)
 
 <!--
   Want to show more? Add images to assets/screenshots/ (products, stock entry,
